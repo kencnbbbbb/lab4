@@ -1,0 +1,16 @@
+Число участников [1..64]:
+Символов на дорожку [1..100000]:
+Повторов [1..20]:
+Дорожки ASCII (префикс до 48 символов), seed=42:
+P0 |M{z1'7Eg^&1zkKx6uG\u(>W{kta<$>uAy{0_n3"-q5QFQ6~`|
+P1 |D6,t~\y?(#HG94qEK}RE3<M)O,@P#0>NJM6:_@ahVn+gQ/r-|
+P2 |BdT!F,U(\edf6+!f;FJ)7hc|*>Y6;3^K@I}9>tbrT7Jx]^=C|
+P3 |,TJF%ChK{Dxj~W`(d2[h5Kq~0[R5Z)V/DTyEOuC;l,/;h2pV|
+MODE       MEDIAN_MS     MIN_MS        MAX_MS        EVENTS CHECK
+Mutex      0.108000      0.081625      0.168250      4000 OK
+Semaphore  0.325042      0.242375      0.444541      4000 OK
+Barrier    14.012625     11.613334     14.895208     4000 OK
+SpinLock   0.409584      0.369041      0.524083      4000 OK
+SpinWait   0.075958      0.054208      0.114584      4000 OK
+Monitor    0.144708      0.124583      0.157000      4000 OK
+Все события и порядок каждой дорожки проверены.

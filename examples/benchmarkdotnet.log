@@ -1,0 +1,665 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 12 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// ***** Done, took 00:00:00 (0.04 sec)   *****
+// Found 12 benchmarks:
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Barrier]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Monitor]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Mutex]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Semaphore]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinLock]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinWait]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Barrier]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Monitor]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Mutex]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Semaphore]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinLock]
+//   NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinWait]
+
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Barrier]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 202041.00 ns, 202.0410 us/op
+WorkloadJitting  1: 1 op, 79819875.00 ns, 79.8199 ms/op
+
+WorkloadWarmup   1: 4 op, 286389750.00 ns, 71.5974 ms/op
+
+WorkloadActual   1: 4 op, 280030084.00 ns, 70.0075 ms/op
+WorkloadActual   2: 4 op, 276406208.00 ns, 69.1016 ms/op
+WorkloadActual   3: 4 op, 258888833.00 ns, 64.7222 ms/op
+WorkloadActual   4: 4 op, 247305209.00 ns, 61.8263 ms/op
+WorkloadActual   5: 4 op, 259122000.00 ns, 64.7805 ms/op
+
+WorkloadResult   1: 4 op, 280030084.00 ns, 70.0075 ms/op
+WorkloadResult   2: 4 op, 276406208.00 ns, 69.1016 ms/op
+WorkloadResult   3: 4 op, 258888833.00 ns, 64.7222 ms/op
+WorkloadResult   4: 4 op, 247305209.00 ns, 61.8263 ms/op
+WorkloadResult   5: 4 op, 259122000.00 ns, 64.7805 ms/op
+
+
+Mean = 66.088 ms, StdErr = 1.520 ms (2.30%), N = 5, StdDev = 3.398 ms
+Min = 61.826 ms, Q1 = 64.722 ms, Median = 64.781 ms, Q3 = 69.102 ms, Max = 70.008 ms
+IQR = 4.379 ms, LowerFence = 58.153 ms, UpperFence = 75.671 ms
+ConfidenceInterval = [53.004 ms; 79.171 ms] (CI 99.9%), Margin = 13.084 ms (19.80% of Mean)
+Skewness = 0.03, Kurtosis = 0.98, MValue = 2
+
+// ** Remained 11 (91,7 %) benchmark(s) to run. Estimated finish 2026-12-15 17:25 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Monitor]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 212666.00 ns, 212.6660 us/op
+WorkloadJitting  1: 1 op, 29973292.00 ns, 29.9733 ms/op
+
+WorkloadWarmup   1: 4 op, 129563167.00 ns, 32.3908 ms/op
+
+WorkloadActual   1: 4 op, 139651750.00 ns, 34.9129 ms/op
+WorkloadActual   2: 4 op, 119678375.00 ns, 29.9196 ms/op
+WorkloadActual   3: 4 op, 121248167.00 ns, 30.3120 ms/op
+WorkloadActual   4: 4 op, 119624000.00 ns, 29.9060 ms/op
+WorkloadActual   5: 4 op, 119928583.00 ns, 29.9821 ms/op
+
+WorkloadResult   1: 4 op, 119678375.00 ns, 29.9196 ms/op
+WorkloadResult   2: 4 op, 121248167.00 ns, 30.3120 ms/op
+WorkloadResult   3: 4 op, 119624000.00 ns, 29.9060 ms/op
+WorkloadResult   4: 4 op, 119928583.00 ns, 29.9821 ms/op
+
+
+Mean = 30.030 ms, StdErr = 0.095 ms (0.32%), N = 4, StdDev = 0.191 ms
+Min = 29.906 ms, Q1 = 29.916 ms, Median = 29.951 ms, Q3 = 30.065 ms, Max = 30.312 ms
+IQR = 0.148 ms, LowerFence = 29.694 ms, UpperFence = 30.287 ms
+ConfidenceInterval = [28.796 ms; 31.264 ms] (CI 99.9%), Margin = 1.234 ms (4.11% of Mean)
+Skewness = 0.69, Kurtosis = 1.26, MValue = 2
+
+// ** Remained 10 (83,3 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Mutex]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 168750.00 ns, 168.7500 us/op
+WorkloadJitting  1: 1 op, 30296750.00 ns, 30.2968 ms/op
+
+WorkloadWarmup   1: 4 op, 119069083.00 ns, 29.7673 ms/op
+
+WorkloadActual   1: 4 op, 119741542.00 ns, 29.9354 ms/op
+WorkloadActual   2: 4 op, 118687041.00 ns, 29.6718 ms/op
+WorkloadActual   3: 4 op, 120193333.00 ns, 30.0483 ms/op
+WorkloadActual   4: 4 op, 126745167.00 ns, 31.6863 ms/op
+WorkloadActual   5: 4 op, 137076666.00 ns, 34.2692 ms/op
+
+WorkloadResult   1: 4 op, 119741542.00 ns, 29.9354 ms/op
+WorkloadResult   2: 4 op, 118687041.00 ns, 29.6718 ms/op
+WorkloadResult   3: 4 op, 120193333.00 ns, 30.0483 ms/op
+WorkloadResult   4: 4 op, 126745167.00 ns, 31.6863 ms/op
+WorkloadResult   5: 4 op, 137076666.00 ns, 34.2692 ms/op
+
+
+Mean = 31.122 ms, StdErr = 0.863 ms (2.77%), N = 5, StdDev = 1.929 ms
+Min = 29.672 ms, Q1 = 29.935 ms, Median = 30.048 ms, Q3 = 31.686 ms, Max = 34.269 ms
+IQR = 1.751 ms, LowerFence = 27.309 ms, UpperFence = 34.313 ms
+ConfidenceInterval = [23.694 ms; 38.551 ms] (CI 99.9%), Margin = 7.429 ms (23.87% of Mean)
+Skewness = 0.71, Kurtosis = 1.53, MValue = 2
+
+// ** Remained 9 (75,0 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Semaphore]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 222542.00 ns, 222.5420 us/op
+WorkloadJitting  1: 1 op, 35050917.00 ns, 35.0509 ms/op
+
+WorkloadWarmup   1: 4 op, 152115208.00 ns, 38.0288 ms/op
+
+WorkloadActual   1: 4 op, 155048042.00 ns, 38.7620 ms/op
+WorkloadActual   2: 4 op, 146411917.00 ns, 36.6030 ms/op
+WorkloadActual   3: 4 op, 145200584.00 ns, 36.3001 ms/op
+WorkloadActual   4: 4 op, 150513791.00 ns, 37.6284 ms/op
+WorkloadActual   5: 4 op, 155549958.00 ns, 38.8875 ms/op
+
+WorkloadResult   1: 4 op, 155048042.00 ns, 38.7620 ms/op
+WorkloadResult   2: 4 op, 146411917.00 ns, 36.6030 ms/op
+WorkloadResult   3: 4 op, 145200584.00 ns, 36.3001 ms/op
+WorkloadResult   4: 4 op, 150513791.00 ns, 37.6284 ms/op
+WorkloadResult   5: 4 op, 155549958.00 ns, 38.8875 ms/op
+
+
+Mean = 37.636 ms, StdErr = 0.533 ms (1.42%), N = 5, StdDev = 1.192 ms
+Min = 36.300 ms, Q1 = 36.603 ms, Median = 37.628 ms, Q3 = 38.762 ms, Max = 38.887 ms
+IQR = 2.159 ms, LowerFence = 33.364 ms, UpperFence = 42.001 ms
+ConfidenceInterval = [33.045 ms; 42.227 ms] (CI 99.9%), Margin = 4.591 ms (12.20% of Mean)
+Skewness = -0.01, Kurtosis = 0.83, MValue = 2
+
+// ** Remained 8 (66,7 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinLock]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 203167.00 ns, 203.1670 us/op
+WorkloadJitting  1: 1 op, 40470167.00 ns, 40.4702 ms/op
+
+WorkloadWarmup   1: 4 op, 166502875.00 ns, 41.6257 ms/op
+
+WorkloadActual   1: 4 op, 169486959.00 ns, 42.3717 ms/op
+WorkloadActual   2: 4 op, 152586875.00 ns, 38.1467 ms/op
+WorkloadActual   3: 4 op, 139572042.00 ns, 34.8930 ms/op
+WorkloadActual   4: 4 op, 142213958.00 ns, 35.5535 ms/op
+WorkloadActual   5: 4 op, 145834792.00 ns, 36.4587 ms/op
+
+WorkloadResult   1: 4 op, 152586875.00 ns, 38.1467 ms/op
+WorkloadResult   2: 4 op, 139572042.00 ns, 34.8930 ms/op
+WorkloadResult   3: 4 op, 142213958.00 ns, 35.5535 ms/op
+WorkloadResult   4: 4 op, 145834792.00 ns, 36.4587 ms/op
+
+
+Mean = 36.263 ms, StdErr = 0.705 ms (1.94%), N = 4, StdDev = 1.410 ms
+Min = 34.893 ms, Q1 = 35.388 ms, Median = 36.006 ms, Q3 = 36.881 ms, Max = 38.147 ms
+IQR = 1.492 ms, LowerFence = 33.150 ms, UpperFence = 39.119 ms
+ConfidenceInterval = [27.150 ms; 45.376 ms] (CI 99.9%), Margin = 9.113 ms (25.13% of Mean)
+Skewness = 0.34, Kurtosis = 1.03, MValue = 2
+
+// ** Remained 7 (58,3 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinWait]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 221625.00 ns, 221.6250 us/op
+WorkloadJitting  1: 1 op, 34955792.00 ns, 34.9558 ms/op
+
+WorkloadWarmup   1: 4 op, 140823166.00 ns, 35.2058 ms/op
+
+WorkloadActual   1: 4 op, 138485084.00 ns, 34.6213 ms/op
+WorkloadActual   2: 4 op, 137584917.00 ns, 34.3962 ms/op
+WorkloadActual   3: 4 op, 138483792.00 ns, 34.6209 ms/op
+WorkloadActual   4: 4 op, 143384625.00 ns, 35.8462 ms/op
+WorkloadActual   5: 4 op, 129650791.00 ns, 32.4127 ms/op
+
+WorkloadResult   1: 4 op, 138485084.00 ns, 34.6213 ms/op
+WorkloadResult   2: 4 op, 137584917.00 ns, 34.3962 ms/op
+WorkloadResult   3: 4 op, 138483792.00 ns, 34.6209 ms/op
+WorkloadResult   4: 4 op, 129650791.00 ns, 32.4127 ms/op
+
+
+Mean = 34.013 ms, StdErr = 0.536 ms (1.58%), N = 4, StdDev = 1.072 ms
+Min = 32.413 ms, Q1 = 33.900 ms, Median = 34.509 ms, Q3 = 34.621 ms, Max = 34.621 ms
+IQR = 0.721 ms, LowerFence = 32.819 ms, UpperFence = 35.702 ms
+ConfidenceInterval = [27.086 ms; 40.940 ms] (CI 99.9%), Margin = 6.927 ms (20.37% of Mean)
+Skewness = -0.73, Kurtosis = 1.3, MValue = 2
+
+// ** Remained 6 (50,0 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Barrier]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 200500.00 ns, 200.5000 us/op
+WorkloadJitting  1: 1 op, 33205958.00 ns, 33.2060 ms/op
+
+WorkloadWarmup   1: 4 op, 130748250.00 ns, 32.6871 ms/op
+
+WorkloadActual   1: 4 op, 131199667.00 ns, 32.7999 ms/op
+WorkloadActual   2: 4 op, 129981375.00 ns, 32.4953 ms/op
+WorkloadActual   3: 4 op, 129815375.00 ns, 32.4538 ms/op
+WorkloadActual   4: 4 op, 129461167.00 ns, 32.3653 ms/op
+WorkloadActual   5: 4 op, 129932667.00 ns, 32.4832 ms/op
+
+WorkloadResult   1: 4 op, 129981375.00 ns, 32.4953 ms/op
+WorkloadResult   2: 4 op, 129815375.00 ns, 32.4538 ms/op
+WorkloadResult   3: 4 op, 129461167.00 ns, 32.3653 ms/op
+WorkloadResult   4: 4 op, 129932667.00 ns, 32.4832 ms/op
+
+
+Mean = 32.449 ms, StdErr = 0.029 ms (0.09%), N = 4, StdDev = 0.059 ms
+Min = 32.365 ms, Q1 = 32.432 ms, Median = 32.469 ms, Q3 = 32.486 ms, Max = 32.495 ms
+IQR = 0.055 ms, LowerFence = 32.350 ms, UpperFence = 32.568 ms
+ConfidenceInterval = [32.070 ms; 32.829 ms] (CI 99.9%), Margin = 0.379 ms (1.17% of Mean)
+Skewness = -0.57, Kurtosis = 1.17, MValue = 2
+
+// ** Remained 5 (41,7 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Monitor]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 176875.00 ns, 176.8750 us/op
+WorkloadJitting  1: 1 op, 31035750.00 ns, 31.0358 ms/op
+
+WorkloadWarmup   1: 4 op, 122144791.00 ns, 30.5362 ms/op
+
+WorkloadActual   1: 4 op, 116145583.00 ns, 29.0364 ms/op
+WorkloadActual   2: 4 op, 114003625.00 ns, 28.5009 ms/op
+WorkloadActual   3: 4 op, 113519250.00 ns, 28.3798 ms/op
+WorkloadActual   4: 4 op, 114352083.00 ns, 28.5880 ms/op
+WorkloadActual   5: 4 op, 116601500.00 ns, 29.1504 ms/op
+
+WorkloadResult   1: 4 op, 116145583.00 ns, 29.0364 ms/op
+WorkloadResult   2: 4 op, 114003625.00 ns, 28.5009 ms/op
+WorkloadResult   3: 4 op, 113519250.00 ns, 28.3798 ms/op
+WorkloadResult   4: 4 op, 114352083.00 ns, 28.5880 ms/op
+WorkloadResult   5: 4 op, 116601500.00 ns, 29.1504 ms/op
+
+
+Mean = 28.731 ms, StdErr = 0.153 ms (0.53%), N = 5, StdDev = 0.341 ms
+Min = 28.380 ms, Q1 = 28.501 ms, Median = 28.588 ms, Q3 = 29.036 ms, Max = 29.150 ms
+IQR = 0.535 ms, LowerFence = 27.698 ms, UpperFence = 29.840 ms
+ConfidenceInterval = [27.417 ms; 30.045 ms] (CI 99.9%), Margin = 1.314 ms (4.57% of Mean)
+Skewness = 0.22, Kurtosis = 0.86, MValue = 2
+
+// ** Remained 4 (33,3 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Mutex]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 186041.00 ns, 186.0410 us/op
+WorkloadJitting  1: 1 op, 30680166.00 ns, 30.6802 ms/op
+
+WorkloadWarmup   1: 4 op, 117911417.00 ns, 29.4779 ms/op
+
+WorkloadActual   1: 4 op, 119068541.00 ns, 29.7671 ms/op
+WorkloadActual   2: 4 op, 122144583.00 ns, 30.5361 ms/op
+WorkloadActual   3: 4 op, 119179833.00 ns, 29.7950 ms/op
+WorkloadActual   4: 4 op, 119308792.00 ns, 29.8272 ms/op
+WorkloadActual   5: 4 op, 121602250.00 ns, 30.4006 ms/op
+
+WorkloadResult   1: 4 op, 119068541.00 ns, 29.7671 ms/op
+WorkloadResult   2: 4 op, 122144583.00 ns, 30.5361 ms/op
+WorkloadResult   3: 4 op, 119179833.00 ns, 29.7950 ms/op
+WorkloadResult   4: 4 op, 119308792.00 ns, 29.8272 ms/op
+WorkloadResult   5: 4 op, 121602250.00 ns, 30.4006 ms/op
+
+
+Mean = 30.065 ms, StdErr = 0.166 ms (0.55%), N = 5, StdDev = 0.372 ms
+Min = 29.767 ms, Q1 = 29.795 ms, Median = 29.827 ms, Q3 = 30.401 ms, Max = 30.536 ms
+IQR = 0.606 ms, LowerFence = 28.887 ms, UpperFence = 31.309 ms
+ConfidenceInterval = [28.634 ms; 31.497 ms] (CI 99.9%), Margin = 1.431 ms (4.76% of Mean)
+Skewness = 0.32, Kurtosis = 0.82, MValue = 2
+
+// ** Remained 3 (25,0 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Semaphore]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 229458.00 ns, 229.4580 us/op
+WorkloadJitting  1: 1 op, 31176208.00 ns, 31.1762 ms/op
+
+WorkloadWarmup   1: 4 op, 122948916.00 ns, 30.7372 ms/op
+
+WorkloadActual   1: 4 op, 124970625.00 ns, 31.2427 ms/op
+WorkloadActual   2: 4 op, 124505959.00 ns, 31.1265 ms/op
+WorkloadActual   3: 4 op, 124170875.00 ns, 31.0427 ms/op
+WorkloadActual   4: 4 op, 125483125.00 ns, 31.3708 ms/op
+WorkloadActual   5: 4 op, 143539167.00 ns, 35.8848 ms/op
+
+WorkloadResult   1: 4 op, 124970625.00 ns, 31.2427 ms/op
+WorkloadResult   2: 4 op, 124505959.00 ns, 31.1265 ms/op
+WorkloadResult   3: 4 op, 124170875.00 ns, 31.0427 ms/op
+WorkloadResult   4: 4 op, 125483125.00 ns, 31.3708 ms/op
+
+
+Mean = 31.196 ms, StdErr = 0.071 ms (0.23%), N = 4, StdDev = 0.143 ms
+Min = 31.043 ms, Q1 = 31.106 ms, Median = 31.185 ms, Q3 = 31.275 ms, Max = 31.371 ms
+IQR = 0.169 ms, LowerFence = 30.852 ms, UpperFence = 31.528 ms
+ConfidenceInterval = [30.274 ms; 32.117 ms] (CI 99.9%), Margin = 0.922 ms (2.96% of Mean)
+Skewness = 0.13, Kurtosis = 0.91, MValue = 2
+
+// ** Remained 2 (16,7 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinLock]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 220417.00 ns, 220.4170 us/op
+WorkloadJitting  1: 1 op, 35110500.00 ns, 35.1105 ms/op
+
+WorkloadWarmup   1: 4 op, 142375125.00 ns, 35.5938 ms/op
+
+WorkloadActual   1: 4 op, 141818709.00 ns, 35.4547 ms/op
+WorkloadActual   2: 4 op, 145753000.00 ns, 36.4383 ms/op
+WorkloadActual   3: 4 op, 138872041.00 ns, 34.7180 ms/op
+WorkloadActual   4: 4 op, 159519750.00 ns, 39.8799 ms/op
+WorkloadActual   5: 4 op, 152685750.00 ns, 38.1714 ms/op
+
+WorkloadResult   1: 4 op, 141818709.00 ns, 35.4547 ms/op
+WorkloadResult   2: 4 op, 145753000.00 ns, 36.4383 ms/op
+WorkloadResult   3: 4 op, 138872041.00 ns, 34.7180 ms/op
+WorkloadResult   4: 4 op, 159519750.00 ns, 39.8799 ms/op
+WorkloadResult   5: 4 op, 152685750.00 ns, 38.1714 ms/op
+
+
+Mean = 36.932 ms, StdErr = 0.937 ms (2.54%), N = 5, StdDev = 2.095 ms
+Min = 34.718 ms, Q1 = 35.455 ms, Median = 36.438 ms, Q3 = 38.171 ms, Max = 39.880 ms
+IQR = 2.717 ms, LowerFence = 31.380 ms, UpperFence = 42.247 ms
+ConfidenceInterval = [28.866 ms; 44.999 ms] (CI 99.9%), Margin = 8.067 ms (21.84% of Mean)
+Skewness = 0.29, Kurtosis = 1.11, MValue = 2
+
+// ** Remained 1 (8,3 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// **************************
+// Benchmark: NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinWait]
+// *** Execute ***
+// Launch: 1 / 1
+// ! Failed to set up priority High for process System.Diagnostics.Process (Lab4Bench). Make sure you have the right permissions. Message: Permission denied
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+// GC=Concurrent Workstation
+// HardwareIntrinsics=ArmBase+AdvSimd,AES,CRC32,DP,RDM,SHA1,SHA256 VectorSize=128
+// Job: Job-ZJAZEH(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1)
+
+OverheadJitting  1: 1 op, 219333.00 ns, 219.3330 us/op
+WorkloadJitting  1: 1 op, 33163000.00 ns, 33.1630 ms/op
+
+WorkloadWarmup   1: 4 op, 125971208.00 ns, 31.4928 ms/op
+
+WorkloadActual   1: 4 op, 126188041.00 ns, 31.5470 ms/op
+WorkloadActual   2: 4 op, 122716333.00 ns, 30.6791 ms/op
+WorkloadActual   3: 4 op, 120568417.00 ns, 30.1421 ms/op
+WorkloadActual   4: 4 op, 120515792.00 ns, 30.1289 ms/op
+WorkloadActual   5: 4 op, 120728334.00 ns, 30.1821 ms/op
+
+WorkloadResult   1: 4 op, 122716333.00 ns, 30.6791 ms/op
+WorkloadResult   2: 4 op, 120568417.00 ns, 30.1421 ms/op
+WorkloadResult   3: 4 op, 120515792.00 ns, 30.1289 ms/op
+WorkloadResult   4: 4 op, 120728334.00 ns, 30.1821 ms/op
+
+
+Mean = 30.283 ms, StdErr = 0.132 ms (0.44%), N = 4, StdDev = 0.265 ms
+Min = 30.129 ms, Q1 = 30.139 ms, Median = 30.162 ms, Q3 = 30.306 ms, Max = 30.679 ms
+IQR = 0.168 ms, LowerFence = 29.888 ms, UpperFence = 30.558 ms
+ConfidenceInterval = [28.571 ms; 31.995 ms] (CI 99.9%), Margin = 1.712 ms (5.65% of Mean)
+Skewness = 0.73, Kurtosis = 1.3, MValue = 2
+
+// ** Remained 0 (0,0 %) benchmark(s) to run. Estimated finish 2026-12-15 17:24 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts/results/NativeBench-report.csv
+  BenchmarkDotNet.Artifacts/results/NativeBench-report-github.md
+  BenchmarkDotNet.Artifacts/results/NativeBench-report.html
+
+// * Detailed results *
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Barrier]
+Runtime = ; GC = 
+Mean = 66.088 ms, StdErr = 1.520 ms (2.30%), N = 5, StdDev = 3.398 ms
+Min = 61.826 ms, Q1 = 64.722 ms, Median = 64.781 ms, Q3 = 69.102 ms, Max = 70.008 ms
+IQR = 4.379 ms, LowerFence = 58.153 ms, UpperFence = 75.671 ms
+ConfidenceInterval = [53.004 ms; 79.171 ms] (CI 99.9%), Margin = 13.084 ms (19.80% of Mean)
+Skewness = 0.03, Kurtosis = 0.98, MValue = 2
+-------------------- Histogram --------------------
+[60.695 ms ; 66.947 ms) | @@@
+[66.947 ms ; 72.616 ms) | @@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Monitor]
+Runtime = ; GC = 
+Mean = 30.030 ms, StdErr = 0.095 ms (0.32%), N = 4, StdDev = 0.191 ms
+Min = 29.906 ms, Q1 = 29.916 ms, Median = 29.951 ms, Q3 = 30.065 ms, Max = 30.312 ms
+IQR = 0.148 ms, LowerFence = 29.694 ms, UpperFence = 30.287 ms
+ConfidenceInterval = [28.796 ms; 31.264 ms] (CI 99.9%), Margin = 1.234 ms (4.11% of Mean)
+Skewness = 0.69, Kurtosis = 1.26, MValue = 2
+-------------------- Histogram --------------------
+[29.748 ms ; 30.470 ms) | @@@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Mutex]
+Runtime = ; GC = 
+Mean = 31.122 ms, StdErr = 0.863 ms (2.77%), N = 5, StdDev = 1.929 ms
+Min = 29.672 ms, Q1 = 29.935 ms, Median = 30.048 ms, Q3 = 31.686 ms, Max = 34.269 ms
+IQR = 1.751 ms, LowerFence = 27.309 ms, UpperFence = 34.313 ms
+ConfidenceInterval = [23.694 ms; 38.551 ms] (CI 99.9%), Margin = 7.429 ms (23.87% of Mean)
+Skewness = 0.71, Kurtosis = 1.53, MValue = 2
+-------------------- Histogram --------------------
+[29.198 ms ; 32.160 ms) | @@@@
+[32.160 ms ; 35.750 ms) | @
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=Semaphore]
+Runtime = ; GC = 
+Mean = 37.636 ms, StdErr = 0.533 ms (1.42%), N = 5, StdDev = 1.192 ms
+Min = 36.300 ms, Q1 = 36.603 ms, Median = 37.628 ms, Q3 = 38.762 ms, Max = 38.887 ms
+IQR = 2.159 ms, LowerFence = 33.364 ms, UpperFence = 42.001 ms
+ConfidenceInterval = [33.045 ms; 42.227 ms] (CI 99.9%), Margin = 4.591 ms (12.20% of Mean)
+Skewness = -0.01, Kurtosis = 0.83, MValue = 2
+-------------------- Histogram --------------------
+[35.385 ms ; 37.343 ms) | @@
+[37.343 ms ; 39.173 ms) | @@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinLock]
+Runtime = ; GC = 
+Mean = 36.263 ms, StdErr = 0.705 ms (1.94%), N = 4, StdDev = 1.410 ms
+Min = 34.893 ms, Q1 = 35.388 ms, Median = 36.006 ms, Q3 = 36.881 ms, Max = 38.147 ms
+IQR = 1.492 ms, LowerFence = 33.150 ms, UpperFence = 39.119 ms
+ConfidenceInterval = [27.150 ms; 45.376 ms] (CI 99.9%), Margin = 9.113 ms (25.13% of Mean)
+Skewness = 0.34, Kurtosis = 1.03, MValue = 2
+-------------------- Histogram --------------------
+[34.510 ms ; 36.842 ms) | @@@
+[36.842 ms ; 39.313 ms) | @
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=cpp, Primitive=SpinWait]
+Runtime = ; GC = 
+Mean = 34.013 ms, StdErr = 0.536 ms (1.58%), N = 4, StdDev = 1.072 ms
+Min = 32.413 ms, Q1 = 33.900 ms, Median = 34.509 ms, Q3 = 34.621 ms, Max = 34.621 ms
+IQR = 0.721 ms, LowerFence = 32.819 ms, UpperFence = 35.702 ms
+ConfidenceInterval = [27.086 ms; 40.940 ms] (CI 99.9%), Margin = 6.927 ms (20.37% of Mean)
+Skewness = -0.73, Kurtosis = 1.3, MValue = 2
+-------------------- Histogram --------------------
+[31.526 ms ; 33.622 ms) | @
+[33.622 ms ; 35.508 ms) | @@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Barrier]
+Runtime = ; GC = 
+Mean = 32.449 ms, StdErr = 0.029 ms (0.09%), N = 4, StdDev = 0.059 ms
+Min = 32.365 ms, Q1 = 32.432 ms, Median = 32.469 ms, Q3 = 32.486 ms, Max = 32.495 ms
+IQR = 0.055 ms, LowerFence = 32.350 ms, UpperFence = 32.568 ms
+ConfidenceInterval = [32.070 ms; 32.829 ms] (CI 99.9%), Margin = 0.379 ms (1.17% of Mean)
+Skewness = -0.57, Kurtosis = 1.17, MValue = 2
+-------------------- Histogram --------------------
+[32.317 ms ; 32.544 ms) | @@@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Monitor]
+Runtime = ; GC = 
+Mean = 28.731 ms, StdErr = 0.153 ms (0.53%), N = 5, StdDev = 0.341 ms
+Min = 28.380 ms, Q1 = 28.501 ms, Median = 28.588 ms, Q3 = 29.036 ms, Max = 29.150 ms
+IQR = 0.535 ms, LowerFence = 27.698 ms, UpperFence = 29.840 ms
+ConfidenceInterval = [27.417 ms; 30.045 ms] (CI 99.9%), Margin = 1.314 ms (4.57% of Mean)
+Skewness = 0.22, Kurtosis = 0.86, MValue = 2
+-------------------- Histogram --------------------
+[28.199 ms ; 29.412 ms) | @@@@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Mutex]
+Runtime = ; GC = 
+Mean = 30.065 ms, StdErr = 0.166 ms (0.55%), N = 5, StdDev = 0.372 ms
+Min = 29.767 ms, Q1 = 29.795 ms, Median = 29.827 ms, Q3 = 30.401 ms, Max = 30.536 ms
+IQR = 0.606 ms, LowerFence = 28.887 ms, UpperFence = 31.309 ms
+ConfidenceInterval = [28.634 ms; 31.497 ms] (CI 99.9%), Margin = 1.431 ms (4.76% of Mean)
+Skewness = 0.32, Kurtosis = 0.82, MValue = 2
+-------------------- Histogram --------------------
+[29.482 ms ; 30.164 ms) | @@@
+[30.164 ms ; 30.821 ms) | @@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=Semaphore]
+Runtime = ; GC = 
+Mean = 31.196 ms, StdErr = 0.071 ms (0.23%), N = 4, StdDev = 0.143 ms
+Min = 31.043 ms, Q1 = 31.106 ms, Median = 31.185 ms, Q3 = 31.275 ms, Max = 31.371 ms
+IQR = 0.169 ms, LowerFence = 30.852 ms, UpperFence = 31.528 ms
+ConfidenceInterval = [30.274 ms; 32.117 ms] (CI 99.9%), Margin = 0.922 ms (2.96% of Mean)
+Skewness = 0.13, Kurtosis = 0.91, MValue = 2
+-------------------- Histogram --------------------
+[30.925 ms ; 31.489 ms) | @@@@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinLock]
+Runtime = ; GC = 
+Mean = 36.932 ms, StdErr = 0.937 ms (2.54%), N = 5, StdDev = 2.095 ms
+Min = 34.718 ms, Q1 = 35.455 ms, Median = 36.438 ms, Q3 = 38.171 ms, Max = 39.880 ms
+IQR = 2.717 ms, LowerFence = 31.380 ms, UpperFence = 42.247 ms
+ConfidenceInterval = [28.866 ms; 44.999 ms] (CI 99.9%), Margin = 8.067 ms (21.84% of Mean)
+Skewness = 0.29, Kurtosis = 1.11, MValue = 2
+-------------------- Histogram --------------------
+[33.970 ms ; 37.186 ms) | @@@
+[37.186 ms ; 40.634 ms) | @@
+---------------------------------------------------
+
+NativeBench.RunNative: InProcess(EvaluateOverhead=False, Toolchain=InProcessEmitToolchain, InvocationCount=4, IterationCount=5, UnrollFactor=1, WarmupCount=1) [Backend=go, Primitive=SpinWait]
+Runtime = ; GC = 
+Mean = 30.283 ms, StdErr = 0.132 ms (0.44%), N = 4, StdDev = 0.265 ms
+Min = 30.129 ms, Q1 = 30.139 ms, Median = 30.162 ms, Q3 = 30.306 ms, Max = 30.679 ms
+IQR = 0.168 ms, LowerFence = 29.888 ms, UpperFence = 30.558 ms
+ConfidenceInterval = [28.571 ms; 31.995 ms] (CI 99.9%), Margin = 1.712 ms (5.65% of Mean)
+Skewness = 0.73, Kurtosis = 1.3, MValue = 2
+-------------------- Histogram --------------------
+[29.910 ms ; 30.898 ms) | @@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, macOS Tahoe 26.6.2 (25G83) [Darwin 25.6.0]
+Apple M4, 1 CPU, 10 logical and 10 physical cores
+.NET SDK 9.0.306
+  [Host] : .NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+
+Job=InProcess  EvaluateOverhead=False  Toolchain=InProcessEmitToolchain  
+InvocationCount=4  IterationCount=5  UnrollFactor=1  
+WarmupCount=1  
+
+| Method    | Backend | Primitive | Mean     | Error     | StdDev   |
+|---------- |-------- |---------- |---------:|----------:|---------:|
+| RunNative | cpp     | Barrier   | 66.09 ms | 13.084 ms | 3.398 ms |
+| RunNative | cpp     | Monitor   | 30.03 ms |  1.234 ms | 0.191 ms |
+| RunNative | cpp     | Mutex     | 31.12 ms |  7.429 ms | 1.929 ms |
+| RunNative | cpp     | Semaphore | 37.64 ms |  4.591 ms | 1.192 ms |
+| RunNative | cpp     | SpinLock  | 36.26 ms |  9.113 ms | 1.410 ms |
+| RunNative | cpp     | SpinWait  | 34.01 ms |  6.927 ms | 1.072 ms |
+| RunNative | go      | Barrier   | 32.45 ms |  0.379 ms | 0.059 ms |
+| RunNative | go      | Monitor   | 28.73 ms |  1.314 ms | 0.341 ms |
+| RunNative | go      | Mutex     | 30.07 ms |  1.431 ms | 0.372 ms |
+| RunNative | go      | Semaphore | 31.20 ms |  0.922 ms | 0.143 ms |
+| RunNative | go      | SpinLock  | 36.93 ms |  8.067 ms | 2.095 ms |
+| RunNative | go      | SpinWait  | 30.28 ms |  1.712 ms | 0.265 ms |
+
+// * Hints *
+Outliers
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed (34.91 ms)
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed (42.37 ms)
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed, 2 outliers were detected (32.41 ms, 35.85 ms)
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed, 2 outliers were detected (32.37 ms, 32.80 ms)
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed (35.88 ms)
+  NativeBench.RunNative: InProcess -> 1 outlier  was  removed (31.55 ms)
+
+// * Legends *
+  Backend   : Value of the 'Backend' parameter
+  Primitive : Value of the 'Primitive' parameter
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:11 (11.31 sec), executed benchmarks: 12
+
+Global total time: 00:00:11 (11.88 sec), executed benchmarks: 12
+// * Artifacts cleanup *
+Artifacts cleanup is finished

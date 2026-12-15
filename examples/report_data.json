@@ -1,0 +1,68 @@
+{
+  "race": {
+    "cpp": {
+      "Mutex": "0.108000",
+      "Semaphore": "0.325042",
+      "Barrier": "14.012625",
+      "SpinLock": "0.409584",
+      "SpinWait": "0.075958",
+      "Monitor": "0.144708"
+    },
+    "go": {
+      "Mutex": "0.196000",
+      "Semaphore": "0.326833",
+      "Barrier": "0.910709",
+      "SpinLock": "0.146208",
+      "SpinWait": "0.054709",
+      "Monitor": "0.291709"
+    }
+  },
+  "students": {
+    "cpp": {
+      "seq": "2.444917",
+      "par": "1.167125",
+      "speed": "2.094820"
+    },
+    "go": {
+      "seq": "2.297834",
+      "par": "1.174709",
+      "speed": "1.956088"
+    }
+  },
+  "stopwatch": {
+    "cpp": {
+      "Mutex": "43.528200",
+      "Semaphore": "46.245700",
+      "Barrier": "77.005400",
+      "SpinLock": "47.349600",
+      "SpinWait": "49.844400",
+      "Monitor": "43.172700"
+    },
+    "go": {
+      "Mutex": "37.921300",
+      "Semaphore": "33.645600",
+      "Barrier": "33.780400",
+      "SpinLock": "34.923600",
+      "SpinWait": "30.764800",
+      "Monitor": "31.124600"
+    }
+  },
+  "bdn": {
+    "cpp": {
+      "Mutex": "31.12",
+      "Semaphore": "37.64",
+      "Barrier": "66.09",
+      "SpinLock": "36.26",
+      "SpinWait": "34.01",
+      "Monitor": "30.03"
+    },
+    "go": {
+      "Mutex": "30.07",
+      "Semaphore": "31.20",
+      "Barrier": "32.45",
+      "SpinLock": "36.93",
+      "SpinWait": "30.28",
+      "Monitor": "28.73"
+    }
+  }
+}

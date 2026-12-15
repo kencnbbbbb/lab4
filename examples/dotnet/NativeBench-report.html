@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>NativeBench-20261215-172442</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, macOS Tahoe 26.6.2 (25G83) [Darwin 25.6.0]
+Apple M4, 1 CPU, 10 logical and 10 physical cores
+.NET SDK 9.0.306
+  [Host] : .NET 9.0.10 (9.0.10, 9.0.1025.47515), Arm64 RyuJIT armv8.0-a
+</code></pre>
+<pre><code>Job=InProcess  EvaluateOverhead=False  Toolchain=InProcessEmitToolchain  
+InvocationCount=4  IterationCount=5  UnrollFactor=1  
+WarmupCount=1  
+</code></pre>
+
+<table>
+<thead><tr><th>Method</th><th>Backend</th><th>Primitive</th><th>Mean</th><th>Error</th><th>StdDev</th>
+</tr>
+</thead><tbody><tr><td>RunNative</td><td>cpp</td><td>Barrier</td><td>66.09 ms</td><td>13.084 ms</td><td>3.398 ms</td>
+</tr><tr><td>RunNative</td><td>cpp</td><td>Monitor</td><td>30.03 ms</td><td>1.234 ms</td><td>0.191 ms</td>
+</tr><tr><td>RunNative</td><td>cpp</td><td>Mutex</td><td>31.12 ms</td><td>7.429 ms</td><td>1.929 ms</td>
+</tr><tr><td>RunNative</td><td>cpp</td><td>Semaphore</td><td>37.64 ms</td><td>4.591 ms</td><td>1.192 ms</td>
+</tr><tr><td>RunNative</td><td>cpp</td><td>SpinLock</td><td>36.26 ms</td><td>9.113 ms</td><td>1.410 ms</td>
+</tr><tr><td>RunNative</td><td>cpp</td><td>SpinWait</td><td>34.01 ms</td><td>6.927 ms</td><td>1.072 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>Barrier</td><td>32.45 ms</td><td>0.379 ms</td><td>0.059 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>Monitor</td><td>28.73 ms</td><td>1.314 ms</td><td>0.341 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>Mutex</td><td>30.07 ms</td><td>1.431 ms</td><td>0.372 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>Semaphore</td><td>31.20 ms</td><td>0.922 ms</td><td>0.143 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>SpinLock</td><td>36.93 ms</td><td>8.067 ms</td><td>2.095 ms</td>
+</tr><tr><td>RunNative</td><td>go</td><td>SpinWait</td><td>30.28 ms</td><td>1.712 ms</td><td>0.265 ms</td>
+</tr></tbody></table>
+</body>
+</html>

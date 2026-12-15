@@ -1,0 +1,32 @@
+Число философов [2..32]:
+Приёмов пищи [1..1000]:
+Размышление, мс [0..100]:
+Еда, мс [0..100]:
+FIFO waiter; обе вилки выдаются одновременно
+P0 round=1 THINK
+P1 round=1 THINK
+P3 round=1 THINK
+P2 round=1 THINK
+P4 round=1 THINK
+P0 round=1 WAIT ticket=0
+P0 round=1 EAT ticket=0
+P4 round=1 WAIT ticket=1
+P3 round=1 WAIT ticket=2
+P2 round=1 WAIT ticket=3
+P1 round=1 WAIT ticket=4
+P0 round=1 THINK
+P4 round=1 EAT ticket=1
+P0 round=2 THINK
+P4 round=1 THINK
+P4 round=2 THINK
+P3 round=1 EAT ticket=2
+P0 round=2 WAIT ticket=5
+P4 round=2 WAIT ticket=6
+P3 round=1 THINK
+P3 round=2 THINK
+P2 round=1 EAT ticket=3
+P3 round=2 WAIT ticket=7
+P2 round=1 THINK
+... всего переходов 60
+MEALS P0=3 P1=3 P2=3 P3=3 P4=3 
+FORKS=FREE FIFO=OK CHECK=OK TIME_MS=20.090833

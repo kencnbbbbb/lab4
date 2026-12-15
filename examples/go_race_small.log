@@ -1,0 +1,27 @@
+Число участников [1..64]:
+Символов на дорожку [1..100000]:
+Повторов [1..20]:
+Дорожки ASCII (префикс до 48 символов), seed=42:
+P0 |M{z1'7|
+P1 |Eg^&1z|
+P2 |kKx6uG|
+MODE       MEDIAN_MS     MIN_MS        MAX_MS        EVENTS CHECK
+Mutex      0.007750      0.007750      0.007750      18 OK
+TRACE P1:E P1:g P1:^ P1:& P1:1 P1:z P2:k P2:K P2:x P2:6 P2:u P2:G P0:M P0:{ P0:z P0:1 P0:' P0:7 
+FINISH P1 P2 P0 
+Semaphore  0.004250      0.004250      0.004250      18 OK
+TRACE P1:E P1:g P1:^ P1:& P1:1 P1:z P2:k P2:K P2:x P2:6 P2:u P2:G P0:M P0:{ P0:z P0:1 P0:' P0:7 
+FINISH P1 P2 P0 
+Barrier    0.007208      0.007208      0.007208      18 OK
+TRACE P0:M P1:E P2:k P0:{ P1:g P2:K P0:z P1:^ P2:x P0:1 P1:& P2:6 P0:' P1:1 P2:u P0:7 P1:z P2:G 
+FINISH P0 P1 P2 
+SpinLock   0.002250      0.002250      0.002250      18 OK
+TRACE P0:M P0:{ P0:z P0:1 P0:' P0:7 P1:E P1:g P1:^ P1:& P1:1 P1:z P2:k P2:K P2:x P2:6 P2:u P2:G 
+FINISH P0 P1 P2 
+SpinWait   0.002542      0.002542      0.002542      18 OK
+TRACE P0:M P0:{ P0:z P0:1 P0:' P0:7 P1:E P1:g P1:^ P1:& P1:1 P1:z P2:k P2:K P2:x P2:6 P2:u P2:G 
+FINISH P0 P1 P2 
+Monitor    0.002625      0.002625      0.002625      18 OK
+TRACE P1:E P1:g P1:^ P1:& P1:1 P1:z P0:M P0:{ P0:z P0:1 P0:' P0:7 P2:k P2:K P2:x P2:6 P2:u P2:G 
+FINISH P1 P0 P2 
+Все события и порядок каждой дорожки проверены.

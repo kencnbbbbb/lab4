@@ -1,0 +1,6 @@
+bin/
+build/
+.cache/
+.DS_Store
+dotnet/bin/
+dotnet/obj/

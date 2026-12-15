@@ -1,0 +1,75 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Собрать обе версии",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/run.sh",
+        "build"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ]
+    },
+    {
+      "label": "Запустить C++",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/run.sh",
+        "cpp"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "presentation": {
+        "focus": true
+      }
+    },
+    {
+      "label": "Запустить Go",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/run.sh",
+        "go"
+      ],
+      "problemMatcher": [
+        "$go"
+      ],
+      "presentation": {
+        "focus": true
+      }
+    },
+    {
+      "label": "Проверить лабораторную",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/tests/run_tests.sh"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true
+      }
+    },
+    {
+      "label": "Собрать C++ для отладки",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "${workspaceFolder}/run.sh",
+        "debug"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}

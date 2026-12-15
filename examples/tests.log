@@ -1,0 +1,88 @@
+C++ CHECKS=79 PASS; race, students, philosophers
+=== RUN   TestRace
+=== RUN   TestRace/Mutex/P1
+=== RUN   TestRace/Semaphore/P1
+=== RUN   TestRace/Barrier/P1
+=== RUN   TestRace/SpinLock/P1
+=== RUN   TestRace/SpinWait/P1
+=== RUN   TestRace/Monitor/P1
+=== RUN   TestRace/Mutex/P2
+=== RUN   TestRace/Semaphore/P2
+=== RUN   TestRace/Barrier/P2
+=== RUN   TestRace/SpinLock/P2
+=== RUN   TestRace/SpinWait/P2
+=== RUN   TestRace/Monitor/P2
+=== RUN   TestRace/Mutex/P4
+=== RUN   TestRace/Semaphore/P4
+=== RUN   TestRace/Barrier/P4
+=== RUN   TestRace/SpinLock/P4
+=== RUN   TestRace/SpinWait/P4
+=== RUN   TestRace/Monitor/P4
+=== RUN   TestRace/Mutex/P8
+=== RUN   TestRace/Semaphore/P8
+=== RUN   TestRace/Barrier/P8
+=== RUN   TestRace/SpinLock/P8
+=== RUN   TestRace/SpinWait/P8
+=== RUN   TestRace/Monitor/P8
+--- PASS: TestRace (0.02s)
+    --- PASS: TestRace/Mutex/P1 (0.00s)
+    --- PASS: TestRace/Semaphore/P1 (0.00s)
+    --- PASS: TestRace/Barrier/P1 (0.00s)
+    --- PASS: TestRace/SpinLock/P1 (0.00s)
+    --- PASS: TestRace/SpinWait/P1 (0.00s)
+    --- PASS: TestRace/Monitor/P1 (0.00s)
+    --- PASS: TestRace/Mutex/P2 (0.00s)
+    --- PASS: TestRace/Semaphore/P2 (0.00s)
+    --- PASS: TestRace/Barrier/P2 (0.00s)
+    --- PASS: TestRace/SpinLock/P2 (0.00s)
+    --- PASS: TestRace/SpinWait/P2 (0.00s)
+    --- PASS: TestRace/Monitor/P2 (0.00s)
+    --- PASS: TestRace/Mutex/P4 (0.00s)
+    --- PASS: TestRace/Semaphore/P4 (0.00s)
+    --- PASS: TestRace/Barrier/P4 (0.00s)
+    --- PASS: TestRace/SpinLock/P4 (0.00s)
+    --- PASS: TestRace/SpinWait/P4 (0.00s)
+    --- PASS: TestRace/Monitor/P4 (0.00s)
+    --- PASS: TestRace/Mutex/P8 (0.00s)
+    --- PASS: TestRace/Semaphore/P8 (0.00s)
+    --- PASS: TestRace/Barrier/P8 (0.00s)
+    --- PASS: TestRace/SpinLock/P8 (0.00s)
+    --- PASS: TestRace/SpinWait/P8 (0.00s)
+    --- PASS: TestRace/Monitor/P8 (0.00s)
+=== RUN   TestStudents
+--- PASS: TestStudents (0.01s)
+=== RUN   TestPhilosophers
+=== RUN   TestPhilosophers/N2/R1
+=== RUN   TestPhilosophers/N2/R7
+=== RUN   TestPhilosophers/N2/R30
+=== RUN   TestPhilosophers/N3/R1
+=== RUN   TestPhilosophers/N3/R7
+=== RUN   TestPhilosophers/N3/R30
+=== RUN   TestPhilosophers/N5/R1
+=== RUN   TestPhilosophers/N5/R7
+=== RUN   TestPhilosophers/N5/R30
+=== RUN   TestPhilosophers/N8/R1
+=== RUN   TestPhilosophers/N8/R7
+=== RUN   TestPhilosophers/N8/R30
+=== RUN   TestPhilosophers/N32/R1
+=== RUN   TestPhilosophers/N32/R7
+=== RUN   TestPhilosophers/N32/R30
+--- PASS: TestPhilosophers (0.04s)
+    --- PASS: TestPhilosophers/N2/R1 (0.00s)
+    --- PASS: TestPhilosophers/N2/R7 (0.00s)
+    --- PASS: TestPhilosophers/N2/R30 (0.00s)
+    --- PASS: TestPhilosophers/N3/R1 (0.00s)
+    --- PASS: TestPhilosophers/N3/R7 (0.00s)
+    --- PASS: TestPhilosophers/N3/R30 (0.00s)
+    --- PASS: TestPhilosophers/N5/R1 (0.00s)
+    --- PASS: TestPhilosophers/N5/R7 (0.00s)
+    --- PASS: TestPhilosophers/N5/R30 (0.00s)
+    --- PASS: TestPhilosophers/N8/R1 (0.00s)
+    --- PASS: TestPhilosophers/N8/R7 (0.00s)
+    --- PASS: TestPhilosophers/N8/R30 (0.00s)
+    --- PASS: TestPhilosophers/N32/R1 (0.00s)
+    --- PASS: TestPhilosophers/N32/R7 (0.00s)
+    --- PASS: TestPhilosophers/N32/R30 (0.02s)
+PASS
+ok  	lab4sem3	1.506s
+INTEGRATION CHECKS=78 PASS; independent averages, invalid input, menu, timeout, FIFO

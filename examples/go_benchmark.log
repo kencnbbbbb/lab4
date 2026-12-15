@@ -1,0 +1,24 @@
+goos: darwin
+goarch: arm64
+pkg: lab4sem3
+cpu: Apple M4
+BenchmarkRace/Mutex-10         	     578	    193830 ns/op	   99654 B/op	      19 allocs/op
+BenchmarkRace/Mutex-10         	     604	    200644 ns/op	   99566 B/op	      19 allocs/op
+BenchmarkRace/Mutex-10         	     570	    201050 ns/op	   99595 B/op	      19 allocs/op
+BenchmarkRace/Semaphore-10     	     321	    360928 ns/op	   99569 B/op	      19 allocs/op
+BenchmarkRace/Semaphore-10     	     328	    360968 ns/op	   99557 B/op	      19 allocs/op
+BenchmarkRace/Semaphore-10     	     343	    362109 ns/op	   99570 B/op	      19 allocs/op
+BenchmarkRace/Barrier-10       	     120	    972553 ns/op	   99553 B/op	      19 allocs/op
+BenchmarkRace/Barrier-10       	     123	    964436 ns/op	   99556 B/op	      19 allocs/op
+BenchmarkRace/Barrier-10       	     121	    976249 ns/op	   99564 B/op	      19 allocs/op
+BenchmarkRace/SpinLock-10      	     856	    185834 ns/op	   99561 B/op	      19 allocs/op
+BenchmarkRace/SpinLock-10      	     682	    173473 ns/op	   99595 B/op	      19 allocs/op
+BenchmarkRace/SpinLock-10      	     758	    167343 ns/op	   99561 B/op	      19 allocs/op
+BenchmarkRace/SpinWait-10      	    2377	     55844 ns/op	   99697 B/op	      20 allocs/op
+BenchmarkRace/SpinWait-10      	    2156	     56946 ns/op	   99688 B/op	      20 allocs/op
+BenchmarkRace/SpinWait-10      	    2222	     56551 ns/op	   99684 B/op	      20 allocs/op
+BenchmarkRace/Monitor-10       	     537	    233206 ns/op	   99553 B/op	      19 allocs/op
+BenchmarkRace/Monitor-10       	     519	    233380 ns/op	   99554 B/op	      19 allocs/op
+BenchmarkRace/Monitor-10       	     536	    228698 ns/op	   99553 B/op	      19 allocs/op
+PASS
+ok  	lab4sem3	3.162s

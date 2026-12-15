@@ -1,0 +1,6 @@
+lab4_cpp task=1, input=race_small.in: EXIT=0 CHECK=PASS
+lab4_cpp task=2, input=students.in: EXIT=0 CHECK=PASS
+lab4_cpp task=3, input=philosophers.in: EXIT=0 CHECK=PASS
+lab4_go task=1, input=race_small.in: EXIT=0 CHECK=PASS
+lab4_go task=2, input=students.in: EXIT=0 CHECK=PASS
+lab4_go task=3, input=philosophers.in: EXIT=0 CHECK=PASS
